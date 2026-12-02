@@ -22,6 +22,7 @@ Already on this account, and not recopied here:
 - [studio roles](cards/studio-roles.md) — a role writes its decision; the art director does not draw
 - [content writes](cards/content-writes.md) — dry-run, one pack, leave the other pack's bytes alone
 - [one sentence to production](cards/one-sentence-pipeline.md) — eight steps, sixteen skills; conductor still open
+- [novel to game](cards/novel-to-game.md) — a novel as source: cited bible, then six play checks
 
 ## One sentence to production
 
