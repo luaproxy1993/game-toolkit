@@ -23,6 +23,7 @@ Already on this account, and not recopied here:
 - [content writes](cards/content-writes.md) — dry-run, one pack, leave the other pack's bytes alone
 - [one sentence to production](cards/one-sentence-pipeline.md) — eight steps, sixteen skills; conductor still open
 - [novel to game](cards/novel-to-game.md) — a novel as source: cited bible, then six play checks
+- [opengame](cards/opengame.md) — template remix and a five-stage quality loop before ready
 
 ## One sentence to production
 
