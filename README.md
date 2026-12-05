@@ -24,6 +24,7 @@ Already on this account, and not recopied here:
 - [one sentence to production](cards/one-sentence-pipeline.md) — eight steps, sixteen skills; conductor still open
 - [novel to game](cards/novel-to-game.md) — a novel as source: cited bible, then six play checks
 - [opengame](cards/opengame.md) — template remix and a five-stage quality loop before ready
+- [ink studio](cards/ink-studio.md) — code-sculpted pixel splats; turn, stats, regenerate frames
 
 ## One sentence to production
 
