@@ -1,0 +1,11 @@
+{
+  "skill": "gdd-generator",
+  "test_cases": [
+    {"input": "Generate a full GDD from this idea", "should_trigger": true},
+    {"input": "Turn this one sentence into a complete game design document", "should_trigger": true},
+    {"input": "I need Character.AI level character prompts and a full GDD", "should_trigger": true},
+    {"input": "Make a detailed game proposal with systems and branches", "should_trigger": true},
+    {"input": "Write a simple story outline", "should_trigger": false},
+    {"input": "Fix this bug in my code", "should_trigger": false}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "skill": "gdd-generator",
+  "test_cases": [
+    {
+      "name": "hostage_motel_style",
+      "input": "Make a full GDD for a game where you play a kidnapper leader trapped in a motel with hostages and police outside",
+      "assertions": [
+        "Produces complete GDD with acts, systems, endings",
+        "Includes deep character sheets with System Prompts",
+        "Includes scene asset prompts",
+        "Matches Dusk Motel level of detail"
+      ]
+    },
+    {
+      "name": "sci_fi_one_sentence",
+      "input": "One sentence: A lone courier on a dying space station must decide which crew members to save before the air runs out",
+      "assertions": [
+        "Generates full structured GDD from one sentence",
+        "Creates multiple characters with private goals and voice",
+        "Includes branching choices and endings",
+        "Provides image generation prompts for key locations"
+      ]
+    },
+    {
+      "name": "chinese_request",
+      "input": "用一句话生成完整GDD：你是古代书院的守夜人，要在三天内查出谁在夜里改写典籍",
+      "assertions": [
+        "Responds in Chinese",
+        "Delivers full GDD with character prompts and asset prompts",
+        "Maintains high structural precision"
+      ]
+    }
+  ]
+}

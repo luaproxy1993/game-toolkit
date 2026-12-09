@@ -18,6 +18,7 @@ First-party skills for the [one-sentence-to-production](../cards/one-sentence-pi
 | [world-ship-qa](world-ship-qa) | 8 | Pack paths, cold start, resource audit, reference-shell parity, release list |
 | [dokiworld-ui-taste](dokiworld-ui-taste) | support | SillyTavern extension UI taste, not the world pack |
 | [game-maker-pipeline](game-maker-pipeline) | support | Another genre's conductor; do not use it as this path's |
+| [gdd-generator](gdd-generator) | support | One-sentence idea to a full GDD: acts, choices, systems, endings, asset prompts, and character System Prompts. Not a step on the eight-step path, and not a substitute for `intake-intent-scope`. |
 
 ## Already on this account
 
