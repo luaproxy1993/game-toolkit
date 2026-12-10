@@ -19,6 +19,7 @@ First-party skills for the [one-sentence-to-production](../cards/one-sentence-pi
 | [dokiworld-ui-taste](dokiworld-ui-taste) | support | SillyTavern extension UI taste, not the world pack |
 | [game-maker-pipeline](game-maker-pipeline) | support | Another genre's conductor; do not use it as this path's |
 | [gdd-generator](gdd-generator) | support | One-sentence idea to a full GDD: acts, choices, systems, endings, asset prompts, and character System Prompts. Not a step on the eight-step path, and not a substitute for `intake-intent-scope`. |
+| [v7-master-director](v7-master-director) | support | PixVerse V7 prompt director: pick one of six tracks, lock the opening line to a reference film and a director, then pass the 12-item delivery gate. Not a step on the eight-step path, and not [pixverse-r1](pixverse-r1). |
 
 ## Already on this account
 
