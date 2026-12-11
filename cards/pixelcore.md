@@ -1,0 +1,11 @@
+# Pixelcore
+
+Source: https://github.com/xikhar/pixelcore — MIT, about 2.5k stars, v0.2.0, commit `d6ed15e` (2026-12-06). A zero-dependency WebGL2 + Web Audio engine (146 ES modules) for lit, layered pixel art, with a first page per deliverable, a starter template and a gallery, plus Node scripts that plan from a reference (`ref`, `refkit`), capture (`shot`), run timed look rounds (`round`), and record and measure loops (`record`, `look`). Needs Node 22+ and Chrome/Chromium; `ffmpeg` only for MP4/GIF. Skill: `pixelcore`, self-check with `scripts/selftest.mjs`.
+
+Rule. Use it for lit, layered pixel stills, posters, seamless loops, short films, small playable 2D games, character turnarounds with idle and walk loops, and game UI, when real-time 2D deferred lighting (key light, lamps, cast and contact shadows, occlusion, reflections, haze, glow), palette snap, and clocked headless look rounds beat hand-painted or image-model sprite sheets. It composes frames procedurally from depth planes, surfaces and motion operators; it does not cut or paint sprite sheets. The input can be words, a photo, a sketch, pixel art or a screenshot of the user's game.
+
+Keep its discipline. Start the clock with `round.mjs --start --budget`, write the plan with numbers into `DECISIONS.md` before code, and build the first lit version from that plan. Run look rounds against 4× crops and the measured regions every few changes, and treat a region or loop-seam number as the evidence, not a liked screenshot. Capture once, then hand over only through `round.mjs --handover`; the time budget belongs to the user.
+
+It sits beside code-drawn and splat routes such as [ink studio](ink-studio.md) and `pixelfx`, and the image-model sprite skills; it does not replace [opengame](opengame.md)'s template remix or [world-ship-qa](https://github.com/luaproxy1993/world-ship-qa). Not for vector, 3D or photoreal art.
+
+Leave. Do not vendor the 146-module engine, starter templates, gallery, references or headless scripts into this repo; they stay upstream and in the shared skill library. Do not port the engine into a game runtime unasked. On this box WebGL2 runs in software (SwiftShader/llvmpipe), so frame-time numbers from it mean nothing; pin a commit hash, since 0.2.0 changed defaults from 0.1.0.

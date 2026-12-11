@@ -25,6 +25,7 @@ Already on this account, and not recopied here:
 - [novel to game](cards/novel-to-game.md) — a novel as source: cited bible, then six play checks
 - [opengame](cards/opengame.md) — template remix and a five-stage quality loop before ready
 - [ink studio](cards/ink-studio.md) — code-sculpted pixel splats; turn, stats, regenerate frames
+- [pixelcore](cards/pixelcore.md) — lit, layered pixel art on a deferred-light engine; plan, look rounds, handover
 
 ## One sentence to production
 
