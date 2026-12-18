@@ -26,6 +26,7 @@ Already on this account, and not recopied here:
 - [opengame](cards/opengame.md) — template remix and a five-stage quality loop before ready
 - [ink studio](cards/ink-studio.md) — code-sculpted pixel splats; turn, stats, regenerate frames
 - [pixelcore](cards/pixelcore.md) — lit, layered pixel art on a deferred-light engine; plan, look rounds, handover
+- [nb3 pixel character craft](cards/nb3-pixel-character-craft.md) — NB3 style starter, CC0 mannequin stamp, lossless extract and auto-mirror into a fixed-grid spritesheet
 
 ## One sentence to production
 
