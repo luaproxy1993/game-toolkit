@@ -1,0 +1,9 @@
+# Copywriting
+
+Source: https://github.com/coreyhaines31/marketingskills — MIT, about 68k stars; `skills/copywriting` is v2.4.1 (2026-12-09), and the shared library copy matches that version. The repo's latest release is `v2.14.65` (2026-12-22). A conversion-copywriting skill for homepage, landing, pricing and feature page copy, and for choosing which headline, promise or message to lead with. Its diagnosis, three-question gate and decompose-and-lock steps are adapted from Profound's `improved-copywriting` skill (MIT).
+
+Rule. Diagnose the input first and say the diagnosis in one line: A, a blank brief or generic slop, where the argument is built from the brief; B, a draft with a real voice, which is restored rather than replaced; C, a point edit, where only what was asked changes. Read taste out of the input: vocabulary is a voice choice, where they spent words is a priority, what they left out is scope. Break the page into named units, draft two or three candidates per unit, keep the best and lock it. Run every line through three questions: can the reader picture it, can it be proven true or false, could a competitor write this exact sentence. Write only claims the source material supports; a declined claim names the evidence that would unlock it. Avoid AI tells such as "it's not X, it's Y" or "no X, no Y, no Z". Before delivering, revert any change that is only different, not better.
+
+Use it for English marketing and page copy, such as a game's landing page, store page or homepage. For editing existing Chinese prose, see [chinese humanizer skills](chinese-humanizer-skills.md). It does not write game narrative, dialogue or design documents.
+
+Leave. Do not vendor the skill, its references or evals, or the rest of the marketing skills collection into this repo; they stay upstream and in the shared skill library. Do not reuse its cited conversion statistics as claims about our own games. Pin a version; the skill changes often.

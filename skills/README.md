@@ -21,6 +21,7 @@ First-party skills for the [one-sentence-to-production](../cards/one-sentence-pi
 | [gdd-generator](gdd-generator) | support | One-sentence idea to a full GDD: acts, choices, systems, endings, asset prompts, and character System Prompts. Not a step on the eight-step path, and not a substitute for `intake-intent-scope`. |
 | [v7-master-director](v7-master-director) | support | PixVerse V7 prompt director: pick one of six tracks, lock the opening line to a reference film and a director, then pass the 12-item delivery gate. Not a step on the eight-step path, and not [pixverse-r1](pixverse-r1). |
 | [seedaudio-voice](seedaudio-voice) | support | Seed Audio 1.5 voice-prompt writing: lock the source lines and reading, then voice, performance, and timeline. Delivers a prompt, not generated audio. Not a step on the eight-step path, and not [narrative-voice-production](narrative-voice-production). |
+| [pixel-npc-sprite-maker](pixel-npc-sprite-maker) | support | One chunky-pixel concept to one NPC's engine sprite sheet: snap it as the standing master, lock head, hem, silhouette length and prop thickness, reject poses that redraw them, and pack with `snap_npc.py`. Not a step on the eight-step path. |
 
 ## Already on this account
 

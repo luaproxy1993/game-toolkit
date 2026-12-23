@@ -1,0 +1,4 @@
+Source: /Users/a123/.grok/skills/pixel-npc-sprite-maker (user's existing Grok skill on their Mac)
+License: not stated in the original folder; treated as the owner's own skill, copied into the shared library with their request to collect related skills.
+Installed: 2026-12-03
+Notes: The original SKILL.md pointed at ~/.grok/skills/.../snap_npc.py; the copy uses <skill-dir>/scripts/snap_npc.py. Needs Python 3 and Pillow.

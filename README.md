@@ -27,6 +27,12 @@ Already on this account, and not recopied here:
 - [ink studio](cards/ink-studio.md) — code-sculpted pixel splats; turn, stats, regenerate frames
 - [pixelcore](cards/pixelcore.md) — lit, layered pixel art on a deferred-light engine; plan, look rounds, handover
 - [nb3 pixel character craft](cards/nb3-pixel-character-craft.md) — NB3 style starter, CC0 mannequin stamp, lossless extract and auto-mirror into a fixed-grid spritesheet
+- [pixelfx](cards/pixelfx.md) — code-drawn pixel effects; find an existing effect, recolor, render, look, refine
+- [agent sprite forge](cards/agent-sprite-forge.md) — five image-model skills for sprites, video-to-sprite animation, maps, media routes, and code art only on request
+- [game character sprites](cards/game-character-sprites.md) — native 32/64/128 fixed-cell character sheets; sizes are a hard deliverable
+- [pxl pixel art](cards/pxl-pixel-art.md) — pixel art as an editable JS DSL; mirror, outline, swap, stamp
+- [chinese humanizer skills](cards/chinese-humanizer-skills.md) — four Chinese de-AI-tone edits; facts and voice first; lieflat is non-commercial
+- [copywriting](cards/copywriting.md) — English page copy; diagnose first, support every claim
 
 ## One sentence to production
 
