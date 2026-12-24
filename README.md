@@ -34,6 +34,7 @@ Already on this account, and not recopied here:
 - [chinese humanizer skills](cards/chinese-humanizer-skills.md) — four Chinese de-AI-tone edits; facts and voice first; lieflat is non-commercial
 - [copywriting](cards/copywriting.md) — English page copy; diagnose first, support every claim
 - [blender agent 3d production](cards/blender-agent-3d-production.md) — agent-driven Blender: rules and checks before modeling, render-look-fix loop, coarse-to-fine render
+- [photo to 3dgs](cards/photo-to-3dgs.md) — one still photo to a 60 fps Three.js + 3DGS lookdev scene: offline ML bake, six pass checks, deterministic MP4 loop with stereo audio
 
 ## One sentence to production
 
