@@ -33,6 +33,7 @@ Already on this account, and not recopied here:
 - [pxl pixel art](cards/pxl-pixel-art.md) — pixel art as an editable JS DSL; mirror, outline, swap, stamp
 - [chinese humanizer skills](cards/chinese-humanizer-skills.md) — four Chinese de-AI-tone edits; facts and voice first; lieflat is non-commercial
 - [copywriting](cards/copywriting.md) — English page copy; diagnose first, support every claim
+- [blender agent 3d production](cards/blender-agent-3d-production.md) — agent-driven Blender: rules and checks before modeling, render-look-fix loop, coarse-to-fine render
 
 ## One sentence to production
 
