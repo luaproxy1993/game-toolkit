@@ -1,0 +1,16 @@
+# Somewhere in the Clouds
+
+Source: https://github.com/georgevibing/somewhere-in-the-clouds — author @georgevibing, playable at https://georgevibing.github.io/somewhere-in-the-clouds/. MIT (code, docs and original game assets; the bundled Blender generator `apps/game/tools/dock-ironwork.py` is GPL-3.0-or-later, and Three.js, Earcut and Fraunces keep their own notices). Commit `f912af6` (2026-12-14). A single-player third-person steam-courier flight game and, more usefully, an agent harness for a browser Three.js project: Three.js 0.187 `WebGPURenderer` + TSL, strict TypeScript, Vite, pnpm. The harness is `AGENTS.md` (`CLAUDE.md` just includes it), the project skill `.claude/skills/build-section/SKILL.md` (same file under `.agents/skills/`), section contracts in `docs/sections/`, the `./dev` command runner, `./dev gate`, deterministic capture and autopilot tools, and an asset provenance registry in `licenses/`. The upstream `build-section` skill is a pointer to `docs/sections/README.md`. Adapted into the shared skill library as the generic `threejs-section-gate`.
+
+Rule. Use it when a browser Three.js game is built by agents one playable section at a time and each beat has to be judged from the player's camera. Keep its loop:
+
+- Write a section contract before code: essence, one layout file, beats, shots with capture commands, assets, owned files, observable acceptance criteria (artifacts, readability, craft, showcase), exit and stop conditions, review log. Register each section with a start pose so warp, capture and tests share one start.
+- Block out framing, input, camera and an autopilot that finishes the route before adding detail. Fix scale, occlusion and light direction at play size.
+- Capture deterministically: step the simulation clock to chosen times, optionally with autopilot replay or several fixed cameras at one instant. Save the first set as `before/`, inspect at play size and as thumbnails, fix the biggest visible failure, recapture with the same settings. A pixel diff is a change detector, not an art score; a review claim needs a frame and an observable reason.
+- Run one gate before every commit: lint, tests, build, browser smoke and the asset registry check.
+- Register every asset with source, author, licence, modifications and generator or prompt. Prefer CC0; reject unlicensed, NC or ND assets; generate credits from the registry; keep references out of the player build.
+- For WebGPU + TSL, import from `three/webgpu` and `three/tsl`, avoid `WebGLRenderer`, raw GLSL and `onBeforeCompile`, log the backend that started, and make both WebGPU and the WebGL2 fallback pass.
+
+It sits beside the Three.js production skills and [world-ship-qa](https://github.com/luaproxy1993/world-ship-qa); it is the route for section-by-section visual QA of a real-time Three.js game, not a packaging or release checklist.
+
+Leave. Do not vendor the game, harness, docs, capture tools or assets into this repo; they stay upstream and, as the adapted workflow, in the shared skill library. The logs mention `game-project-bootstrap` and `critic-review-loop`, which are not published in the repository. Do not copy the GPL Blender generator into an MIT project without keeping its licence. Pin a commit hash.

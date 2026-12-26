@@ -35,6 +35,12 @@ Already on this account, and not recopied here:
 - [copywriting](cards/copywriting.md) — English page copy; diagnose first, support every claim
 - [blender agent 3d production](cards/blender-agent-3d-production.md) — agent-driven Blender: rules and checks before modeling, render-look-fix loop, coarse-to-fine render
 - [photo to 3dgs](cards/photo-to-3dgs.md) — one still photo to a 60 fps Three.js + 3DGS lookdev scene: offline ML bake, six pass checks, deterministic MP4 loop with stereo audio
+- [somewhere in the clouds](cards/somewhere-in-the-clouds.md) — MIT Three.js WebGPU + TSL agent harness: section contracts, autopilot captures, `./dev gate`, asset provenance
+- [swingverse](cards/swingverse.md) — MIT Three.js 0.180 rope-swinging city: custom GLSL, Web Worker districts, offline synthesized MP3, Cloudflare Worker
+- [astra web game patterns](cards/astra-web-games-patterns.md) — game.rpcx.io survey: TokenGremlin packed Blender builds, Eclipse Tokyo checks (ideas only), 长风, Parallax, Knights on Bikes, Starglade
+- [guizang game skill](cards/guizang-game-skill.md) — AGPL-3.0 phased browser 3D action game skill from Fable 5.2, single HTML; not 长风
+- [playertwo skills](cards/playertwo-skills.md) — MIT PlayerTwo agent skills (45) and playable portfolio; craft skills reusable, platform skills tied to PlayerTwo
+- [kevintngo game skills](cards/kevintngo-game-skills.md) — inkloop Rune (MIT), Paper City room and game dev guide (no explicit licence)
 
 ## One sentence to production
 
