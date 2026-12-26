@@ -2,6 +2,7 @@
   "schema_version": "1.0",
   "updated_at": "2026-12-27",
   "repo": "https://github.com/luaproxy1993/game-toolkit",
+  "agent_standard": "AGENT_STANDARD.md",
   "pre_build_intake": {
     "description": "玩家丢入任何素材后，Agent 先查 index.json 与 templates/，在制作前回答四问：长什么样 / 怎么玩 / 多少消耗 / 实际效果。",
     "questions": [

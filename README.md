@@ -1,3 +1,5 @@
+> **所有游戏 / Demo 子机器人开工前必读 · Read before building any game or demo: [AGENT_STANDARD.md](AGENT_STANDARD.md)** — 游戏与 Demo 制作统一规范 · Agent Standard（强制前置检索 → 从 GitHub 引用 Skills / Cards → 开工前四问 → 五步闭环与视觉验收门禁 → 交付后反哺）。
+
 # game-toolkit
 
 > AI 游戏范式参考库 · A public, human- and Agent-queryable reference library of game **templates**, composable **modules**, **skills & cards**, and battle-tested **pitfalls**.
