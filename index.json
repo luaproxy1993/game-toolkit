@@ -932,6 +932,10 @@
     {
       "id": "swingverse",
       "path": "cards/swingverse.md"
+    },
+    {
+      "id": "web-3d-diorama",
+      "path": "cards/web-3d-diorama.md"
     }
   ],
   "skills": [
