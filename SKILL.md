@@ -20,3 +20,7 @@ The toolkit is https://github.com/luaproxy1993/game-toolkit. The local checkout 
 5. A campaign lock stays in that campaign. A card does not restate one game's speeches, flags, or endings.
 
 Done when an existing card was the rule you followed, or the new card is on `main`.
+
+## Before starting a new demo
+
+Before starting a new demo, consult `index.json`, `templates/`, `modules/`, and `pitfalls/` in this repo. Pick the closest playable template by paradigm, snap on composable modules, and check the matching pitfalls. When a player drops any input, first answer the four pre-build questions from the matched template entry: what it will look like (`visual_anchor`), how it plays (`gameplay_loop` + `modules`), how much it costs to build (`estimated_cost`), and what the real deliverable or minimal playable slice looks like (`expected_outcome`). 开工前先回答四问：长什么样 / 怎么玩 / 多少消耗 / 实际效果。

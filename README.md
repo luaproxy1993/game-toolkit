@@ -1,5 +1,34 @@
 # game-toolkit
 
+> AI 游戏范式参考库 · A public, human- and Agent-queryable reference library of game **templates**, composable **modules**, **skills & cards**, and battle-tested **pitfalls**.
+
+## 四个支柱 · Four pillars
+
+| 支柱 | 内容 | 入口 |
+| --- | --- | --- |
+| **Templates 范例模板库** | 近期做出的可玩 demo，按范式分组：叙事 / 角色卡转游戏、街机 / 竞速 / 动作、体素 / FPV / 模拟、陪伴 / Three.js 数字人、手机竖屏 / 小红书小工具 | [templates/](templates/README.md) |
+| **Modules 可组合模组** | 可跨模板外挂的能力：3DGS 空间舞台、SBS 透明角色待机、体素实例化 + 烘焙 AO、HD-2D 广告牌精灵、手机竖屏与小红书壳、单文件 / 小红书打包、本地存档与用量账本 | [modules/](modules/README.md) |
+| **Skills & Cards** | 第一方生产管线 skills，以及从 GitHub 精选方案沉淀的决策卡 | [skills/](skills/README.md) · [cards/](cards/) |
+| **Pitfalls 踩坑库** | 按症状速查的实战踩坑与五步黄金流程 | [pitfalls/](pitfalls/README.md) |
+| **index.json（给 AI Agent）** | 机器可读索引，列出全部 templates / modules / pitfalls / cards / skills | [index.json](index.json) |
+
+## 开工前四问 · Pre-build intake
+
+玩家往 AI 游戏平台丢进任何素材时，Agent 先查 [`index.json`](index.json) 和 [`templates/`](templates/README.md)，匹配最接近的模板和可组合模组，**在动手制作之前**先告诉玩家四件事：
+
+1. **长什么样**（`visual_anchor`）：匹配模板的视觉锚点，附在线试玩或实机截图。
+2. **怎么玩**（`gameplay_loop` + `modules`）：核心玩法循环，以及要拼上哪些模组。
+3. **多少消耗**（`estimated_cost`）：大致素材数量、模型 / 媒体生成调用次数、制作时长档位。
+4. **实际效果**（`expected_outcome`）：目标帧率、包体大小、手机竖屏适配，以及先交付的最小可玩白模切片。
+
+玩家确认后，先出实机截图和最小白模切片，点头后再上满血美术。
+
+---
+
+以下为原有说明，保持不变。
+
+# game-toolkit
+
 Rules kept after looking on GitHub, for the agent that makes games in this account.
 
 Before inventing a system, read `cards/`. If nothing covers the job, search GitHub, keep the best licensed solution as a new card, and push it here. A card is the decision. The link is the code.

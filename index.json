@@ -1,0 +1,1003 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27",
+  "repo": "https://github.com/luaproxy1993/game-toolkit",
+  "pre_build_intake": {
+    "description": "玩家丢入任何素材后，Agent 先查 index.json 与 templates/，在制作前回答四问：长什么样 / 怎么玩 / 多少消耗 / 实际效果。",
+    "questions": [
+      {
+        "key": "visual_anchor",
+        "question": "长什么样",
+        "answer_from": [
+          "visual_anchor",
+          "play_url"
+        ]
+      },
+      {
+        "key": "gameplay_loop",
+        "question": "怎么玩",
+        "answer_from": [
+          "gameplay_loop",
+          "modules"
+        ]
+      },
+      {
+        "key": "estimated_cost",
+        "question": "多少消耗",
+        "answer_from": [
+          "estimated_cost"
+        ]
+      },
+      {
+        "key": "expected_outcome",
+        "question": "实际效果",
+        "answer_from": [
+          "expected_outcome"
+        ]
+      }
+    ]
+  },
+  "templates": [
+    {
+      "id": "card2game",
+      "name": "Card2Game",
+      "category": "narrative-and-card",
+      "paradigm": "角色卡 / 文游 → AI AVG",
+      "hook": "拖入 SillyTavern 角色卡或文游设定，一键编译成可玩 AI AVG",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/card2game/",
+      "repo_url": "https://github.com/luaproxy1993/card2game",
+      "doc": "templates/narrative-and-card.md#card2game",
+      "tech_stack": [
+        "TypeScript",
+        "Cloudflare Pages Functions + KV",
+        "DeepSeek",
+        "PixVerse",
+        "Three.js + @sparkjsdev/spark"
+      ],
+      "modules": [
+        "3dgs-splat-stage",
+        "sbs-transparent-character-idle",
+        "local-save-and-usage-ledger",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "skills/doki-game-maker",
+        "skills/mesh-rpg-craft",
+        "skills/cinematic-video-assets",
+        "cards/photo-to-3dgs.md",
+        "cards/dialogue.md"
+      ],
+      "target_platform": [
+        "mobile-portrait",
+        "desktop"
+      ],
+      "visual_anchor": "手机竖屏 AI AVG：场景底图 / 循环视频 / 3DGS 空间舞台 + 前景透明动态立绘 + Doki 风格 HUD",
+      "gameplay_loop": "拖入角色卡或设定 → 编译 → 逐回合选择或自由输入 → AI 推进剧情与数值 → 存档 / 分享 / 导出单文件",
+      "estimated_cost": "网页端 1 次编译调用 + 每回合 1 次对话调用；满血版按角色追加立绘抠图与待机循环视频、按核心场景追加循环视频或 3DGS；本地 CodeAgent 做满血媒体约半天",
+      "expected_outcome": "首页主包约 99 kB gzip；示范 3DGS 大礼堂 .splat 约 2.84 MB 懒加载，无 WebGL2 回退 2D；手机竖屏 + 桌面；可导出单文件 HTML",
+      "tags": [
+        "card-to-game",
+        "avg",
+        "ai-narrative",
+        "3dgs"
+      ]
+    },
+    {
+      "id": "chaebol-heir-q1",
+      "name": "豪门隐秘子嗣 第1季度",
+      "category": "narrative-and-card",
+      "paradigm": "手机叙事 / 剧情养成",
+      "hook": "豪门隐秘子嗣第 1 季度独立手机端试玩版",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/chaebol-heir-q1/",
+      "repo_url": "https://github.com/luaproxy1993/chaebol-heir-q1",
+      "doc": "templates/narrative-and-card.md#chaebol-heir-q1",
+      "tech_stack": [
+        "HTML/CSS/JS"
+      ],
+      "modules": [
+        "mobile-portrait-touch-and-xhs-shell"
+      ],
+      "related": [
+        "skills/cotny-style-narrative-ui",
+        "skills/doki-game-maker",
+        "cards/genre-shape.md"
+      ],
+      "target_platform": [
+        "mobile-portrait"
+      ],
+      "visual_anchor": "深海军蓝 + 金色的豪门叙事手机界面",
+      "gameplay_loop": "剧情推进 → 选项分支 → 数值 / 关系变化 → 下一幕",
+      "estimated_cost": "角色立绘与场景图若干 + 剧情文本；约半天",
+      "expected_outcome": "静态站点，手机竖屏可玩",
+      "tags": [
+        "narrative",
+        "mobile"
+      ]
+    },
+    {
+      "id": "nugao-demo",
+      "name": "女高与魅魔",
+      "category": "narrative-and-card",
+      "paradigm": "DokiWorlds 8 周日程养成叙事",
+      "hook": "DokiWorlds 8 周玩法 + 多模态试玩版",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/nugao-demo/",
+      "repo_url": "https://github.com/luaproxy1993/nugao-demo",
+      "doc": "templates/narrative-and-card.md#nugao-demo",
+      "tech_stack": [
+        "HTML/CSS/JS"
+      ],
+      "modules": [
+        "sbs-transparent-character-idle",
+        "mobile-portrait-touch-and-xhs-shell"
+      ],
+      "related": [
+        "skills/doki-game-maker",
+        "skills/mesh-rpg-craft",
+        "skills/cinematic-video-assets"
+      ],
+      "target_platform": [
+        "mobile-portrait"
+      ],
+      "visual_anchor": "海军蓝 + 粉色校园养成叙事界面，多模态角色与场景素材",
+      "gameplay_loop": "按周安排日程 → 事件与对话 → 数值成长 → 8 周推进到结局",
+      "estimated_cost": "角色立绘、场景图与循环视频若干 + 8 周事件文本；约半天到一天",
+      "expected_outcome": "静态站点，手机竖屏可玩",
+      "tags": [
+        "schedule",
+        "narrative",
+        "dokiworlds"
+      ]
+    },
+    {
+      "id": "hoa-welcome-to-the-neighborhood",
+      "name": "HOA: Welcome to the Neighborhood",
+      "category": "narrative-and-card",
+      "paradigm": "英文点击冒险",
+      "hook": "新房主、五位热情邻居与永不休息的业主委员会",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/hoa-welcome-to-the-neighborhood/",
+      "repo_url": "https://github.com/luaproxy1993/hoa-welcome-to-the-neighborhood",
+      "doc": "templates/narrative-and-card.md#hoa-welcome-to-the-neighborhood",
+      "tech_stack": [
+        "HTML/CSS/JS"
+      ],
+      "modules": [],
+      "related": [
+        "cards/novel-to-game.md",
+        "cards/dialogue.md",
+        "cards/experience-loop.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile"
+      ],
+      "visual_anchor": "英文点击冒险界面：场景图 + 动词栏 + 背包",
+      "gameplay_loop": "Look / Take / Use / Talk / Give → 收集物品 → 与邻居对话 → 解谜；可提示、存读档",
+      "estimated_cost": "每房间 1 张场景图 + 角色与物品图 + 英文文本；约半天到一天",
+      "expected_outcome": "静态站点，桌面 + 手机可玩",
+      "tags": [
+        "point-and-click",
+        "english",
+        "comedy"
+      ]
+    },
+    {
+      "id": "citypop-outrun",
+      "name": "City Pop OutRun",
+      "category": "arcade-and-action",
+      "paradigm": "伪 3D 陪伴驾驶",
+      "hook": "竖屏 9:16 16-bit OutRun × City Pop 陪伴驾驶，自动巡航听电台",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/citypop-outrun/",
+      "repo_url": "https://github.com/luaproxy1993/citypop-outrun",
+      "doc": "templates/arcade-and-action.md#citypop-outrun",
+      "tech_stack": [
+        "HTML",
+        "Canvas",
+        "WebGL2 post-processing",
+        "WebP sprites"
+      ],
+      "modules": [
+        "hd2d-billboard-sprite-pipeline",
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "skills/reverse-game-maker",
+        "cards/swingverse.md",
+        "cards/pixelcore.md"
+      ],
+      "target_platform": [
+        "mobile-portrait-9:16",
+        "xhs-minitool"
+      ],
+      "visual_anchor": "永井博式 City Pop × 16-bit OutRun 透视海岸公路，四时段渐变；先出 4 套静态 Mock",
+      "gameplay_loop": "自动巡航 → 下半屏左右滑动变道 → 松手回巡航并绕开 NPC 车 → 切换时段 / 路段 / 电台",
+      "estimated_cost": "4 套静态 Mock + 车体 3 档转向精灵（轻转用过渡视频抽帧）+ 路边透明 WebP + 1 首本地 BGM；半天到一天",
+      "expected_outcome": "9:16 流畅；平路车体抖动 0.00px；一圈约 58 秒；单文件可派生 Pages 版与小红书 zip",
+      "tags": [
+        "racing",
+        "pseudo-3d",
+        "city-pop",
+        "companion"
+      ]
+    },
+    {
+      "id": "street-racer-portrait",
+      "name": "Street Racer 竖屏版",
+      "category": "arcade-and-action",
+      "paradigm": "16-bit 卡丁车竞速",
+      "hook": "竖屏 HTML5 卡丁车，1 玩家 + 7 AI，金字塔赛道 3 圈",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/street-racer-portrait/",
+      "repo_url": "https://github.com/luaproxy1993/street-racer-portrait",
+      "doc": "templates/arcade-and-action.md#street-racer-portrait",
+      "tech_stack": [
+        "HTML5 Canvas",
+        "Web Audio"
+      ],
+      "modules": [
+        "mobile-portrait-touch-and-xhs-shell"
+      ],
+      "related": [
+        "cards/genre-shape.md",
+        "cards/fun.md"
+      ],
+      "target_platform": [
+        "mobile-portrait"
+      ],
+      "visual_anchor": "Mega Drive 16-bit 俯视伪纵深赛道 + 底部 5 键操作台",
+      "gameplay_loop": "5 键驾驶 → 吃道具箱得追踪火箭 → TURBO → 3 圈冲线",
+      "estimated_cost": "程序化绘制，0 外部媒体；约 20–40 分钟出可玩版",
+      "expected_outcome": "竖屏多点触控可用；需通过 HTTP 打开",
+      "tags": [
+        "racing",
+        "16-bit",
+        "kart"
+      ]
+    },
+    {
+      "id": "hajimi-battle-simulator",
+      "name": "基米斗模拟器",
+      "category": "arcade-and-action",
+      "paradigm": "猫梗 QTE 对战",
+      "hook": "化身战神哈基米，打翻所有猫梗",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/hajimi-battle-simulator/",
+      "repo_url": "https://github.com/luaproxy1993/hajimi-battle-simulator",
+      "doc": "templates/arcade-and-action.md#hajimi-battle-simulator",
+      "tech_stack": [
+        "TypeScript",
+        "Web"
+      ],
+      "modules": [
+        "hd2d-billboard-sprite-pipeline",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "cards/fun.md",
+        "cards/pixelfx.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile",
+        "xhs-minitool"
+      ],
+      "visual_anchor": "猫 meme 透明立绘对峙的战斗台 + 技能按钮与星尘槽",
+      "gameplay_loop": "车轮战或单挑 → 4 个可叠加技能 → 星尘槽满后 3.5 秒狂点连击 → 终结一击",
+      "estimated_cost": "8 张角色立绘 + 抠图 + 音效若干；约 1–3 小时",
+      "expected_outcome": "桌面和手机浏览器可玩；另有小红书离线包",
+      "tags": [
+        "qte",
+        "battle",
+        "meme"
+      ]
+    },
+    {
+      "id": "smash-voxel-tv",
+      "name": "Smash Voxel TV",
+      "category": "arcade-and-action",
+      "paradigm": "体素双摇杆竞技场",
+      "hook": "Smash T.V. 风格体素双摇杆竞技场，多房间、电视头 Boss",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/smash-voxel-tv/",
+      "repo_url": "https://github.com/luaproxy1993/smash-voxel-tv",
+      "doc": "templates/arcade-and-action.md#smash-voxel-tv",
+      "tech_stack": [
+        "Three.js",
+        "Vite singlefile",
+        "Web Audio"
+      ],
+      "modules": [
+        "threejs-voxel-instanced-ao",
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "cards/somewhere-in-the-clouds.md",
+        "cards/playertwo-skills.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "gamepad",
+        "mobile-portrait"
+      ],
+      "visual_anchor": "俯视体素多房间竞技场",
+      "gameplay_loop": "双摇杆移动 / 瞄准 → 冲刺 → 5 把武器 → 清房到 Boss",
+      "estimated_cost": "程序化 Three.js 体素，0 外部美术；音效音乐程序合成；约 1–3 小时",
+      "expected_outcome": "桌面 / 手柄 / 竖屏双摇杆；单文件 HTML",
+      "tags": [
+        "twin-stick",
+        "voxel",
+        "arena"
+      ]
+    },
+    {
+      "id": "smash-canyon-voxel",
+      "name": "Smash Canyon Voxel",
+      "category": "arcade-and-action",
+      "paradigm": "户外体素双摇杆竞技场",
+      "hook": "红岩峡谷午后阳光下的户外体素双摇杆竞技场",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/smash-canyon-voxel/",
+      "repo_url": "https://github.com/luaproxy1993/smash-canyon-voxel",
+      "doc": "templates/arcade-and-action.md#smash-canyon-voxel",
+      "tech_stack": [
+        "Three.js",
+        "Vite singlefile"
+      ],
+      "modules": [
+        "threejs-voxel-instanced-ao",
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "cards/playertwo-skills.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "gamepad",
+        "mobile-portrait"
+      ],
+      "visual_anchor": "明亮午后红岩峡谷，约 65° 陡俯视，7 个连通区域",
+      "gameplay_loop": "双摇杆移动 / 瞄准 → 冲刺 → 5 把武器 + Overdrive → 打 Boss",
+      "estimated_cost": "程序化体素 + 2 首 CC BY 3.0 BGM；在 Smash Voxel TV 基础上约 1–2 小时",
+      "expected_outcome": "桌面 + 竖屏；单文件 HTML，音乐在旁边 audio/ 目录",
+      "tags": [
+        "twin-stick",
+        "voxel",
+        "arena"
+      ]
+    },
+    {
+      "id": "zamn-voxel-90s",
+      "name": "Zombies Ate My Block! 90s",
+      "category": "voxel-and-3d-sim",
+      "paradigm": "HD-2D 微体素 B 级片射击",
+      "hook": "90 年代 HD-2D 微体素 B 级片双摇杆射击，5 关、10 把日常武器",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/zamn-voxel-90s/",
+      "repo_url": "https://github.com/luaproxy1993/zamn-voxel-90s",
+      "doc": "templates/voxel-and-3d-sim.md#zamn-voxel-90s",
+      "tech_stack": [
+        "Three.js",
+        "baked-AO micro voxels",
+        "pixel billboards"
+      ],
+      "modules": [
+        "threejs-voxel-instanced-ao",
+        "hd2d-billboard-sprite-pipeline",
+        "mobile-portrait-touch-and-xhs-shell"
+      ],
+      "related": [
+        "cards/game-character-sprites.md",
+        "cards/agent-sprite-forge.md",
+        "skills/pixel-npc-sprite-maker"
+      ],
+      "target_platform": [
+        "mobile-portrait"
+      ],
+      "visual_anchor": "MagicaVoxel 式微缩模型质感的 90 年代场景 + 粗描边卡通像素角色",
+      "gameplay_loop": "双摇杆射击 → 10 把差异化武器 → 救回邻居 → 点亮出口 → 下一关",
+      "estimated_cost": "程序化微体素 + 约 46 个像素角色原画（批量网格出图）+ 5 首母带 MP3；重资产档，约 1–2 天",
+      "expected_outcome": "竖屏 FOV 56–58°，2×5 武器底栏零裁切；重场景稳 60fps",
+      "tags": [
+        "hd2d",
+        "voxel",
+        "shooter",
+        "90s"
+      ]
+    },
+    {
+      "id": "voxel-fpv-valley",
+      "name": "秋谷掠影 FPV",
+      "category": "voxel-and-3d-sim",
+      "paradigm": "体素 FPV 无人机",
+      "hook": "体素秋谷 FPV 无人机模拟，可俯冲穿桥洞",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/voxel-fpv-valley/",
+      "repo_url": "https://github.com/luaproxy1993/voxel-fpv-valley",
+      "doc": "templates/voxel-and-3d-sim.md#voxel-fpv-valley",
+      "tech_stack": [
+        "Three.js",
+        "Vite"
+      ],
+      "modules": [
+        "threejs-voxel-instanced-ao",
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "skills/reverse-game-maker",
+        "cards/somewhere-in-the-clouds.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile",
+        "gamepad"
+      ],
+      "visual_anchor": "细体素秋谷、阶梯翡翠河、9 孔石拱桥、分层秋林；先出 4 张实机感概念图",
+      "gameplay_loop": "双摇杆飞行 → BOOST → 俯冲穿桥洞 → 坠毁雪花屏 → 重新起飞",
+      "estimated_cost": "4 张概念图 + 程序化体素；音效 Web Audio；约 2–4 小时",
+      "expected_outcome": "整谷约 18 draw calls，手机 DPR ≤ 1.5；可导出单文件 HTML",
+      "tags": [
+        "fpv",
+        "voxel",
+        "flight"
+      ]
+    },
+    {
+      "id": "duskkeep-demo",
+      "name": "暮守王国 Duskkeep",
+      "category": "voxel-and-3d-sim",
+      "paradigm": "极简 3D 建造塔防",
+      "hook": "Thronefall 式轻量 3D 建造塔防，10 张关卡",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/duskkeep-demo/",
+      "repo_url": "https://github.com/luaproxy1993/duskkeep-demo",
+      "doc": "templates/voxel-and-3d-sim.md#duskkeep-demo",
+      "tech_stack": [
+        "Three.js",
+        "TypeScript",
+        "Vite"
+      ],
+      "modules": [
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "cards/genre-shape.md",
+        "cards/playertwo-skills.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile",
+        "xhs-minitool"
+      ],
+      "visual_anchor": "极简低多边形 3D 小岛王国",
+      "gameplay_loop": "白天建造 / 升级 → 夜晚守城，国王亲自作战 → 解锁兵种 → 挑战模式",
+      "estimated_cost": "程序化低多边形，0 外部美术；约半天",
+      "expected_outcome": "桌面键鼠 + 手机摇杆；另有小红书包",
+      "tags": [
+        "tower-defense",
+        "base-building",
+        "low-poly"
+      ]
+    },
+    {
+      "id": "dusk-camp",
+      "name": "暮色露营 Dusk Camp",
+      "category": "voxel-and-3d-sim",
+      "paradigm": "俯视像素露营模拟",
+      "hook": "俯视像素湖畔房车露营，黄昏到星空光影流转",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/dusk-camp/",
+      "repo_url": "https://github.com/luaproxy1993/dusk-camp",
+      "doc": "templates/voxel-and-3d-sim.md#dusk-camp",
+      "tech_stack": [
+        "TypeScript",
+        "Vite",
+        "pixel art"
+      ],
+      "modules": [
+        "hd2d-billboard-sprite-pipeline"
+      ],
+      "related": [
+        "cards/pixelcore.md",
+        "cards/pixelfx.md"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile"
+      ],
+      "visual_anchor": "俯视像素湖畔营地，流云与湖面波纹，二头身纸片人伙伴",
+      "gameplay_loop": "自由布置营地 → 看时间与光影流转 → 与伙伴互动",
+      "estimated_cost": "像素场景与角色素材若干，程序化光影；约 2–4 小时",
+      "expected_outcome": "桌面 + 手机浏览器可玩",
+      "tags": [
+        "pixel",
+        "simulation",
+        "cozy"
+      ]
+    },
+    {
+      "id": "voxel-cat-simulator",
+      "name": "圣诞客厅 Voxel Cat Simulator",
+      "category": "voxel-and-3d-sim",
+      "paradigm": "3D 体素宠物模拟",
+      "hook": "竖屏体素圣诞客厅逗猫模拟，用户原图 UV 换脸猫头",
+      "status": "offline-or-xhs-package",
+      "play_url": null,
+      "repo_url": null,
+      "doc": "templates/voxel-and-3d-sim.md#voxel-cat-simulator",
+      "tech_stack": [
+        "Three.js",
+        "PBR",
+        "InstancedMesh",
+        "Web Audio"
+      ],
+      "modules": [
+        "threejs-voxel-instanced-ao",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "cards/blender-agent-3d-production.md",
+        "cards/fun.md"
+      ],
+      "target_platform": [
+        "mobile-portrait",
+        "offline-single-file"
+      ],
+      "visual_anchor": "9:16 客厅中景，壁炉暖光对窗外冷蓝月光，低多边形换脸猫头 + 6 张表情",
+      "gameplay_loop": "逗猫 / 喂食 / 扔玩具 → 猫自主巡房追扑 → 按心情、饱腹、烦躁切换表情与台词",
+      "estimated_cost": "1 张原图 UV + 6 张 96×96 表情贴图 + 程序化 PBR 房间；台词库文本生成；半天到一天",
+      "expected_outcome": "单文件离线 HTML 约 2.44 MB；同屏百级堆叠 Draw Calls 约 350；HTTP 与 file:// 0 报错",
+      "tags": [
+        "voxel",
+        "pet-sim",
+        "offline"
+      ]
+    },
+    {
+      "id": "silver-fir-study-companion",
+      "name": "银杉书斋陪伴",
+      "category": "companion-and-3js",
+      "paradigm": "Three.js 书房陪伴",
+      "hook": "英伦书房自习陪伴 OC，3D 书斋 + 待机循环视频 + 对话",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/silver-fir-study-companion/",
+      "repo_url": "https://github.com/luaproxy1993/silver-fir-study-companion",
+      "doc": "templates/companion-and-3js.md#silver-fir-study-companion",
+      "tech_stack": [
+        "Three.js",
+        "Vite",
+        "idle loop video"
+      ],
+      "modules": [
+        "sbs-transparent-character-idle"
+      ],
+      "related": [
+        "skills/cinematic-video-assets",
+        "skills/narrative-voice-production"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile"
+      ],
+      "visual_anchor": "英伦书房 3D 场景 + 前景循环待机角色",
+      "gameplay_loop": "进入书房 → 角色持续待机 → 点击 / 对话互动",
+      "estimated_cost": "1 张角色定妆 + 1 套场景 + 多段待机循环视频；约半天",
+      "expected_outcome": "桌面 + 手机；相对路径构建，可部署任意子路径",
+      "tags": [
+        "companion",
+        "threejs"
+      ]
+    },
+    {
+      "id": "hogwarts-dorm-malfoy",
+      "name": "霍格沃茨宿舍 · 马尔福大小姐",
+      "category": "companion-and-3js",
+      "paradigm": "Three.js 数字人陪伴",
+      "hook": "零费用锚定帧待机 + 尾帧无缝切入的数字人陪伴",
+      "status": "public",
+      "play_url": "https://luaproxy1993.github.io/hogwarts-dorm-malfoy/",
+      "repo_url": "https://github.com/luaproxy1993/hogwarts-dorm-malfoy",
+      "doc": "templates/companion-and-3js.md#hogwarts-dorm-malfoy",
+      "tech_stack": [
+        "Three.js r186",
+        "dual video",
+        "R2 digital human"
+      ],
+      "modules": [
+        "sbs-transparent-character-idle",
+        "3dgs-splat-stage"
+      ],
+      "related": [
+        "skills/pixverse-r1",
+        "skills/cinematic-video-assets",
+        "skills/narrative-voice-production"
+      ],
+      "target_platform": [
+        "desktop",
+        "mobile"
+      ],
+      "visual_anchor": "星空月夜霍格沃茨豪华宿舍 45° 剖面 + 像素风角色",
+      "gameplay_loop": "锚定帧待机随机串播 → 提问 → 尾帧无缝切入带声回应 → 落回待机",
+      "estimated_cost": "1 张锚定静帧 + 8 段待机循环视频 + 1 个 Three.js 剖面场景；实时数字人仅在提问时调用；半天到一天",
+      "expected_outcome": "待机连续无闪烁、0 实时推理费用；回应在尾帧零跳变切入",
+      "tags": [
+        "companion",
+        "digital-human",
+        "threejs"
+      ]
+    },
+    {
+      "id": "beach-stickball-xhs",
+      "name": "Beach Stickball 沙滩棒打球",
+      "category": "mobile-and-xhs",
+      "paradigm": "3D 像素合作棒球",
+      "hook": "Three.js 3D 像素风合作棒球小品，小红书小工具包",
+      "status": "offline-or-xhs-package",
+      "play_url": null,
+      "repo_url": null,
+      "doc": "templates/mobile-and-xhs.md#beach-stickball-xhs",
+      "tech_stack": [
+        "Three.js",
+        "ES2017 esbuild",
+        "pixelated 384x216"
+      ],
+      "modules": [
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler",
+        "hd2d-billboard-sprite-pipeline"
+      ],
+      "related": [
+        "cards/pixelcore.md",
+        "cards/game-character-sprites.md"
+      ],
+      "target_platform": [
+        "xhs-minitool",
+        "mobile"
+      ],
+      "visual_anchor": "A Short Hike 式锐利 3D 像素海滩球场",
+      "gameplay_loop": "左摇杆移动 + 右按钮挥棒 → 与小狗队友合作连击",
+      "estimated_cost": "程序化 3D 像素场景 + 少量角色素材 + 1 首 BGM；约半天",
+      "expected_outcome": "小红书 zip 约 1.18 MB；竖屏锁定下自动旋转横屏；审计 0 error / 0 warning",
+      "tags": [
+        "xhs",
+        "3d-pixel",
+        "sports",
+        "offline"
+      ]
+    },
+    {
+      "id": "haunting-mobile-v2",
+      "name": "附身豪宅 Haunting Mobile",
+      "category": "mobile-and-xhs",
+      "paradigm": "竖屏幽灵附身惊吓",
+      "hook": "竖屏幽灵附身豪宅道具吓人，逼富豪一家搬家",
+      "status": "offline-or-xhs-package",
+      "play_url": null,
+      "repo_url": null,
+      "doc": "templates/mobile-and-xhs.md#haunting-mobile-v2",
+      "tech_stack": [
+        "Web",
+        "720x1280 design canvas"
+      ],
+      "modules": [
+        "mobile-portrait-touch-and-xhs-shell",
+        "singlefile-and-xhs-bundler"
+      ],
+      "related": [
+        "skills/reverse-game-maker",
+        "skills/intake-intent-scope"
+      ],
+      "target_platform": [
+        "mobile-portrait",
+        "xhs-minitool"
+      ],
+      "visual_anchor": "作者选定的现代新贵轻奢 500㎡ 两层豪宅剖面",
+      "gameplay_loop": "点选道具附身 → 惊吓技能卡 → 吓一家四口 → 逼搬 3 次家",
+      "estimated_cost": "3 版竖屏实机 Mock + 3 座豪宅剖面与一家四口素材；半天到一天",
+      "expected_outcome": "竖屏单手可玩，轻体量，适合小红书分享；以锁定截图验收",
+      "tags": [
+        "xhs",
+        "haunting",
+        "portrait",
+        "offline"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "3dgs-splat-stage",
+      "name": "3DGS 空间舞台",
+      "summary": "Three.js + @sparkjsdev/spark 渲染 .spz/.splat/.ply，无需 COOP/COEP，受限拖拽环顾，叠在角色层之后",
+      "doc": "modules/3dgs-splat-stage.md"
+    },
+    {
+      "id": "sbs-transparent-character-idle",
+      "name": "SBS 透明角色待机",
+      "summary": "左右并排 alpha 待机循环 + Doki 手机 HUD 对齐 + 贴人设的小幅待机动作",
+      "doc": "modules/sbs-transparent-character-idle.md"
+    },
+    {
+      "id": "threejs-voxel-instanced-ao",
+      "name": "体素合并网格 + 实例化 + 烘焙 AO",
+      "summary": "VoxelGrid 蓝图编译、内部面剔除、四邻域烘焙 AO、InstancedMesh + Points，Draw Call 预算约 18–350，手机 DPR ≤ 1.5",
+      "doc": "modules/threejs-voxel-instanced-ao.md"
+    },
+    {
+      "id": "hd2d-billboard-sprite-pipeline",
+      "name": "HD-2D 广告牌精灵管线",
+      "summary": "批量高精原画 + 品红泛洪抠图 + 1px 去边 + 脚底对齐 + alphaTest 0.5 广告牌 + 过渡视频抽中间角度",
+      "doc": "modules/hd2d-billboard-sprite-pipeline.md"
+    },
+    {
+      "id": "mobile-portrait-touch-and-xhs-shell",
+      "name": "手机竖屏触控与小红书壳",
+      "summary": "9:16 竖屏构图、pointerId 多点触控隔离、100dvh + touch-action none、小红书 rotate(90deg) 与合规",
+      "doc": "modules/mobile-portrait-touch-and-xhs-shell.md"
+    },
+    {
+      "id": "singlefile-and-xhs-bundler",
+      "name": "单文件与小红书打包",
+      "summary": "一套 src/ 产出 GitHub Pages（base './'）、file:// 可开单文件 HTML、审计通过的小红书 zip",
+      "doc": "modules/singlefile-and-xhs-bundler.md"
+    },
+    {
+      "id": "local-save-and-usage-ledger",
+      "name": "本地存档与用量账本",
+      "summary": "免登录 IndexedDB 存档 + JSON 导入导出 + 静默真实用量账本 + 额度用完后 BYOK / CLI 交接",
+      "doc": "modules/local-save-and-usage-ledger.md"
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "01-visual-anchor-and-camera",
+      "title": "视觉锚点与镜头",
+      "symptoms": [
+        "概念插画不等于可玩镜头",
+        "灰盒白模过不了视觉验收",
+        "2D 硬仿 3D 地形",
+        "竖屏镜头硬裁横屏"
+      ],
+      "doc": "pitfalls/01-visual-anchor-and-camera.md"
+    },
+    {
+      "id": "02-2d-3d-matting-and-lighting",
+      "title": "2D/3D 抠图与光照",
+      "symptoms": [
+        "PBR 阴影打黑脸",
+        "品红边 / 绿幕残影",
+        "广告牌透明排序",
+        "HD-2D 桶形违和",
+        "flipX 朝向反转"
+      ],
+      "doc": "pitfalls/02-2d-3d-matting-and-lighting.md"
+    },
+    {
+      "id": "03-mobile-portrait-and-xhs-sandbox",
+      "title": "手机竖屏与小红书沙盒",
+      "symptoms": [
+        "小红书横屏提示死锁",
+        "竖屏摇杆速度为 0",
+        "HUD 叠字",
+        "ES2017 / localStorage / 外链合规"
+      ],
+      "doc": "pitfalls/03-mobile-portrait-and-xhs-sandbox.md"
+    },
+    {
+      "id": "04-performance-physics-and-audio",
+      "title": "性能、物理与音频",
+      "symptoms": [
+        "22Hz 抖动",
+        "路段闪烁",
+        "Draw Call 爆炸",
+        "不能俯冲",
+        "合作 AI 刁难",
+        "台词刷屏",
+        "BGM 合成器味"
+      ],
+      "doc": "pitfalls/04-performance-physics-and-audio.md"
+    },
+    {
+      "id": "05-workflow-and-qa-gate",
+      "title": "流程与验收门",
+      "symptoms": [
+        "构建通过但不可交付",
+        "Pages 子路径 404",
+        "单文件打不开",
+        "中文舞台腔"
+      ],
+      "doc": "pitfalls/05-workflow-and-qa-gate.md"
+    }
+  ],
+  "cards": [
+    {
+      "id": "agent-sprite-forge",
+      "path": "cards/agent-sprite-forge.md"
+    },
+    {
+      "id": "astra-web-games-patterns",
+      "path": "cards/astra-web-games-patterns.md"
+    },
+    {
+      "id": "blender-agent-3d-production",
+      "path": "cards/blender-agent-3d-production.md"
+    },
+    {
+      "id": "card-backs",
+      "path": "cards/card-backs.md"
+    },
+    {
+      "id": "chinese-humanizer-skills",
+      "path": "cards/chinese-humanizer-skills.md"
+    },
+    {
+      "id": "content-writes",
+      "path": "cards/content-writes.md"
+    },
+    {
+      "id": "copywriting",
+      "path": "cards/copywriting.md"
+    },
+    {
+      "id": "dialogue",
+      "path": "cards/dialogue.md"
+    },
+    {
+      "id": "experience-loop",
+      "path": "cards/experience-loop.md"
+    },
+    {
+      "id": "fun",
+      "path": "cards/fun.md"
+    },
+    {
+      "id": "game-character-sprites",
+      "path": "cards/game-character-sprites.md"
+    },
+    {
+      "id": "genre-shape",
+      "path": "cards/genre-shape.md"
+    },
+    {
+      "id": "guizang-game-skill",
+      "path": "cards/guizang-game-skill.md"
+    },
+    {
+      "id": "ink-studio",
+      "path": "cards/ink-studio.md"
+    },
+    {
+      "id": "isometric-town-map",
+      "path": "cards/isometric-town-map.md"
+    },
+    {
+      "id": "kevintngo-game-skills",
+      "path": "cards/kevintngo-game-skills.md"
+    },
+    {
+      "id": "nb3-pixel-character-craft",
+      "path": "cards/nb3-pixel-character-craft.md"
+    },
+    {
+      "id": "novel-to-game",
+      "path": "cards/novel-to-game.md"
+    },
+    {
+      "id": "one-sentence-pipeline",
+      "path": "cards/one-sentence-pipeline.md"
+    },
+    {
+      "id": "opengame",
+      "path": "cards/opengame.md"
+    },
+    {
+      "id": "photo-to-3dgs",
+      "path": "cards/photo-to-3dgs.md"
+    },
+    {
+      "id": "pixelcore",
+      "path": "cards/pixelcore.md"
+    },
+    {
+      "id": "pixelfx",
+      "path": "cards/pixelfx.md"
+    },
+    {
+      "id": "playertwo-skills",
+      "path": "cards/playertwo-skills.md"
+    },
+    {
+      "id": "pxl-pixel-art",
+      "path": "cards/pxl-pixel-art.md"
+    },
+    {
+      "id": "short-drama-cut",
+      "path": "cards/short-drama-cut.md"
+    },
+    {
+      "id": "somewhere-in-the-clouds",
+      "path": "cards/somewhere-in-the-clouds.md"
+    },
+    {
+      "id": "studio-roles",
+      "path": "cards/studio-roles.md"
+    },
+    {
+      "id": "swingverse",
+      "path": "cards/swingverse.md"
+    }
+  ],
+  "skills": [
+    {
+      "id": "cinematic-video-assets",
+      "path": "skills/cinematic-video-assets/SKILL.md"
+    },
+    {
+      "id": "cotny-style-narrative-ui",
+      "path": "skills/cotny-style-narrative-ui/SKILL.md"
+    },
+    {
+      "id": "doki-game-maker",
+      "path": "skills/doki-game-maker/SKILL.md"
+    },
+    {
+      "id": "dokiimport",
+      "path": "skills/dokiimport/SKILL.md"
+    },
+    {
+      "id": "dokiworld-ui-taste",
+      "path": "skills/dokiworld-ui-taste/SKILL.md"
+    },
+    {
+      "id": "game-maker-pipeline",
+      "path": "skills/game-maker-pipeline/SKILL.md"
+    },
+    {
+      "id": "gdd-generator",
+      "path": "skills/gdd-generator/SKILL.md"
+    },
+    {
+      "id": "intake-intent-scope",
+      "path": "skills/intake-intent-scope/SKILL.md"
+    },
+    {
+      "id": "mesh-rpg-craft",
+      "path": "skills/mesh-rpg-craft/SKILL.md"
+    },
+    {
+      "id": "narrative-voice-production",
+      "path": "skills/narrative-voice-production/SKILL.md"
+    },
+    {
+      "id": "pixel-npc-sprite-maker",
+      "path": "skills/pixel-npc-sprite-maker/SKILL.md"
+    },
+    {
+      "id": "pixverse-r1",
+      "path": "skills/pixverse-r1/SKILL.md"
+    },
+    {
+      "id": "reverse-game-maker",
+      "path": "skills/reverse-game-maker/SKILL.md"
+    },
+    {
+      "id": "seedaudio-voice",
+      "path": "skills/seedaudio-voice/SKILL.md"
+    },
+    {
+      "id": "v7-master-director",
+      "path": "skills/v7-master-director/SKILL.md"
+    },
+    {
+      "id": "world-ship-qa",
+      "path": "skills/world-ship-qa/SKILL.md"
+    }
+  ]
+}
