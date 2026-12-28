@@ -33,6 +33,18 @@ Always fetch or read `luaproxy1993/game-toolkit` first.
 - [`singlefile-and-xhs-bundler`](modules/singlefile-and-xhs-bundler.md) — 多端一键打包（单文件 / GitHub Pages / 小红书 zip）
 - [`local-save-and-usage-ledger`](modules/local-save-and-usage-ledger.md) — 免登录本地存档与用量账本
 
+### 硬性规则：先审阅技能库，效果优先，禁止默认走最偷懒路线 · Hard Rule: Review the Skill Library First, Quality First, No Lazy Defaults
+
+为任何游戏、Demo 或 2D/3D 场景写代码或制作资产之前，先审阅共享技能库：`game-skills-router`，以及本仓库的 [`index.json`](index.json)、[`cards/`](cards/) 与 [`skills/`](skills/)。按**画面质感与游玩体验效果优先**，选出效果最好的专业管线。
+Before writing code or making assets for any game, demo, or 2D/3D scene, first review the shared skill library (`game-skills-router` plus this repo's `index.json`, `cards/`, and `skills/`), and pick the professional pipeline that delivers the best visual and experiential quality.
+
+- **禁止默认走最偷懒路线**：不得图省事用纯代码硬画的基础几何体 / 方块、占位美术，也不得跳过专业的资产、渲染、手感与验收技能。
+  Never default to the laziest shortcut: no plain code-drawn primitive geometry or boxes, no placeholder art, and no skipping the proper asset, rendering, game-feel, and QA skills.
+- **真正加载并执行所选技能**：读完所选技能并按其规范落地，不要只看技能名凭感觉写。
+  Actually load and follow the chosen skill(s); do not write from the skill name alone.
+- **开干前先亮选型**：动工前用一句话说明选了哪套管线。
+  State the chosen pipeline in one line before starting.
+
 ---
 
 ## 1. 从 GitHub 引用 Skills 与 Cards · Reference Skills and Cards from GitHub
