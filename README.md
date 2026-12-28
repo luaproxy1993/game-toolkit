@@ -73,6 +73,7 @@ Already on this account, and not recopied here:
 - [guizang game skill](cards/guizang-game-skill.md) — AGPL-3.0 phased browser 3D action game skill from Fable 5.2, single HTML; not 长风
 - [playertwo skills](cards/playertwo-skills.md) — MIT PlayerTwo agent skills (45) and playable portfolio; craft skills reusable, platform skills tied to PlayerTwo
 - [kevintngo game skills](cards/kevintngo-game-skills.md) — inkloop Rune (MIT), Paper City room and game dev guide (no explicit licence)
+- [pixelart studio engine](cards/pixelart-studio-engine.md) — Unlicense 2D pixel game engine driven by a coding AI over local MCP: Lua at 60 Hz, headless shots, AI self-play, Linux/Windows/Web packaging; early alpha, no macOS export yet
 
 ## One sentence to production
 
