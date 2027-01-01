@@ -74,6 +74,7 @@ Already on this account, and not recopied here:
 - [playertwo skills](cards/playertwo-skills.md) — MIT PlayerTwo agent skills (45) and playable portfolio; craft skills reusable, platform skills tied to PlayerTwo
 - [kevintngo game skills](cards/kevintngo-game-skills.md) — inkloop Rune (MIT), Paper City room and game dev guide (no explicit licence)
 - [pixelart studio engine](cards/pixelart-studio-engine.md) — Unlicense 2D pixel game engine driven by a coding AI over local MCP: Lua at 60 Hz, headless shots, AI self-play, Linux/Windows/Web packaging; early alpha, no macOS export yet
+- [gamedev skills](cards/gamedev-skills.md) — Apache-2.0 collection of 82 game skills + 1 router across 12 engines; cherry-pick web-game-playtest, game-loop and game-ai, consult the rest on demand
 
 ## One sentence to production
 
